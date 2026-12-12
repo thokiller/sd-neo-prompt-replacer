@@ -1,0 +1,185 @@
+/* Forge Prompt Replacer */
+
+.prompt-replacer-root {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.85em;
+}
+
+.prompt-replacer-boot {
+    opacity: 0.6;
+    padding: 4px 0;
+}
+
+.prompt-replacer-root .pr-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.prompt-replacer-root .pr-header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+}
+
+.prompt-replacer-root .pr-master {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.prompt-replacer-root .pr-master input {
+    cursor: pointer;
+}
+
+.prompt-replacer-root .pr-rules {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.prompt-replacer-root .pr-rule {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid var(--border-color-primary, #d0d0d0);
+    border-radius: 6px;
+    background: var(--background-fill-secondary, transparent);
+}
+
+.prompt-replacer-root .pr-order {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.prompt-replacer-root .pr-order .pr-btn {
+    line-height: 1;
+    padding: 1px 4px;
+    font-size: 0.7em;
+}
+
+.prompt-replacer-root .pr-toggle input {
+    cursor: pointer;
+    transform: scale(1.15);
+}
+
+.prompt-replacer-root .pr-input,
+.prompt-replacer-root .pr-select {
+    min-width: 0;
+    padding: 3px 6px;
+    border: 1px solid var(--border-color-primary, #d0d0d0);
+    border-radius: 4px;
+    background: var(--input-background-fill, #fff);
+    color: var(--body-text-color, inherit);
+    font-size: 1em;
+}
+
+.prompt-replacer-root .pr-name {
+    flex: 0 1 130px;
+}
+
+.prompt-replacer-root .pr-find,
+.prompt-replacer-root .pr-replace {
+    flex: 1 1 140px;
+}
+
+.prompt-replacer-root .pr-arrow {
+    opacity: 0.6;
+}
+
+.prompt-replacer-root .pr-target {
+    flex: 0 0 auto;
+}
+
+.prompt-replacer-root .pr-btn {
+    padding: 3px 8px;
+    border: 1px solid var(--border-color-primary, #d0d0d0);
+    border-radius: 4px;
+    background: var(--button-secondary-background-fill, transparent);
+    color: var(--body-text-color, inherit);
+    cursor: pointer;
+    font-size: 0.95em;
+    white-space: nowrap;
+}
+
+.prompt-replacer-root .pr-btn:hover:not(:disabled) {
+    border-color: var(--color-accent, #ff7c00);
+}
+
+.prompt-replacer-root .pr-btn:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.prompt-replacer-root .pr-btn-primary {
+    font-weight: 600;
+}
+
+.prompt-replacer-root .pr-btn-icon {
+    padding: 3px 6px;
+}
+
+.prompt-replacer-root .pr-btn.pr-active {
+    border-color: var(--color-accent, #ff7c00);
+    font-weight: 700;
+}
+
+.prompt-replacer-root .pr-btn.pr-danger:hover {
+    border-color: #d9534f;
+    color: #d9534f;
+}
+
+.prompt-replacer-root .pr-status {
+    flex: 0 0 auto;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #9a9a9a;
+    opacity: 0.45;
+}
+
+.prompt-replacer-root .pr-status-on {
+    background: #35b45a;
+    opacity: 1;
+}
+
+.prompt-replacer-root .pr-status-pending {
+    background: #e0a800;
+    opacity: 1;
+}
+
+.prompt-replacer-root .pr-status-idle {
+    background: #6f9ad1;
+    opacity: 0.8;
+}
+
+.prompt-replacer-root .pr-empty,
+.prompt-replacer-root .pr-help {
+    opacity: 0.65;
+    font-size: 0.95em;
+    line-height: 1.35;
+}
+
+.prompt-replacer-root .pr-notice {
+    display: none;
+    padding: 4px 6px;
+    border-radius: 4px;
+    background: var(--background-fill-secondary, rgba(128, 128, 128, 0.15));
+}
+
+.prompt-replacer-root .pr-notice-visible {
+    display: block;
+}
+
+.prompt-replacer-root .pr-notice-error {
+    color: #d9534f;
+}
